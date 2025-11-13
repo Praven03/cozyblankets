@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CozyBlankets - Premium Blankets for Every Home</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <h1>🛏️ CozyBlankets</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="cart-icon">
+                    <span class="cart-count">0</span>
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M9 21h6M9 21a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2M9 21H7a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2"/>
+                        <path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Video -->
+    <section id="home" class="hero">
+        <div class="hero-video-container">
+            <video autoplay muted loop playsinline class="hero-video">
+                <source src="https://videos.pexels.com/video-files/3044083/3044083-hd_1920_1080_30fps.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title">Wrap Yourself in Comfort</h1>
+            <p class="hero-subtitle">Discover our premium collection of luxurious blankets</p>
+            <a href="#products" class="cta-button">Shop Now</a>
+        </div>
+    </section>
+
+    <!-- Featured Products Section -->
+    <section id="products" class="products-section">
+        <div class="container">
+            <h2 class="section-title">Our Premium Collection</h2>
+            <p class="section-subtitle">Handpicked blankets for ultimate comfort and style</p>
+            
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1586105251261-72a756497a11?w=800&h=800&fit=crop" alt="Luxury Wool Blanket">
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Premium Wool Blanket</h3>
+                        <p class="product-description">100% Merino wool, ultra-soft and warm</p>
+                        <div class="product-rating">
+                            <span>★★★★★</span>
+                            <span class="rating-count">(124 reviews)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="price">$89.99</span>
+                            <span class="old-price">$119.99</span>
+                        </div>
+                        <button class="add-to-cart-btn" data-product="Premium Wool Blanket" data-price="89.99">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea8?w=800&h=800&fit=crop" alt="Cozy Fleece Blanket">
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Cozy Fleece Blanket</h3>
+                        <p class="product-description">Plush fleece, perfect for chilly nights</p>
+                        <div class="product-rating">
+                            <span>★★★★☆</span>
+                            <span class="rating-count">(98 reviews)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="price">$49.99</span>
+                        </div>
+                        <button class="add-to-cart-btn" data-product="Cozy Fleece Blanket" data-price="49.99">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?w=800&h=800&fit=crop" alt="Silk Blend Blanket">
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Silk Blend Blanket</h3>
+                        <p class="product-description">Luxurious silk blend, elegant and breathable</p>
+                        <div class="product-rating">
+                            <span>★★★★★</span>
+                            <span class="rating-count">(156 reviews)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="price">$129.99</span>
+                        </div>
+                        <button class="add-to-cart-btn" data-product="Silk Blend Blanket" data-price="129.99">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&h=800&fit=crop" alt="Weighted Blanket">
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Weighted Comfort Blanket</h3>
+                        <p class="product-description">Therapeutic weighted blanket for better sleep</p>
+                        <div class="product-rating">
+                            <span>★★★★★</span>
+                            <span class="rating-count">(203 reviews)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="price">$149.99</span>
+                            <span class="old-price">$179.99</span>
+                        </div>
+                        <button class="add-to-cart-btn" data-product="Weighted Comfort Blanket" data-price="149.99">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1602874805490-2e1b3e4e7b3c?w=800&h=800&fit=crop" alt="Cotton Quilt Blanket">
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Cotton Quilt Blanket</h3>
+                        <p class="product-description">Classic quilted design, all-season comfort</p>
+                        <div class="product-rating">
+                            <span>★★★★☆</span>
+                            <span class="rating-count">(87 reviews)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="price">$69.99</span>
+                        </div>
+                        <button class="add-to-cart-btn" data-product="Cotton Quilt Blanket" data-price="69.99">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?w=800&h=800&fit=crop" alt="Cashmere Throw Blanket">
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Cashmere Throw Blanket</h3>
+                        <p class="product-description">Ultra-luxurious cashmere, perfect for gifting</p>
+                        <div class="product-rating">
+                            <span>★★★★★</span>
+                            <span class="rating-count">(142 reviews)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="price">$199.99</span>
+                        </div>
+                        <button class="add-to-cart-btn" data-product="Cashmere Throw Blanket" data-price="199.99">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Showcase Section -->
+    <section class="video-showcase">
+        <div class="container">
+            <h2 class="section-title">Experience the Comfort</h2>
+            <div class="video-grid">
+                <div class="video-card">
+                    <video controls class="showcase-video">
+                        <source src="https://videos.pexels.com/video-files/3044083/3044083-hd_1920_1080_30fps.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                    <h3>Premium Quality</h3>
+                    <p>See why our blankets are the choice of comfort seekers</p>
+                </div>
+                <div class="video-card">
+                    <video controls class="showcase-video">
+                        <source src="https://videos.pexels.com/video-files/3044083/3044083-hd_1920_1080_30fps.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                    <h3>Customer Stories</h3>
+                    <p>Hear from our satisfied customers</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1586105251261-72a756497a11?w=1200&h=800&fit=crop" alt="About Us">
+                </div>
+                <div class="about-text">
+                    <h2>About CozyBlankets</h2>
+                    <p>For over a decade, we've been dedicated to providing the finest quality blankets that combine comfort, style, and durability. Our carefully curated collection features premium materials sourced from around the world.</p>
+                    <p>Every blanket in our collection is designed to provide ultimate comfort while adding elegance to your home. We believe that everyone deserves to experience the luxury of a perfect blanket.</p>
+                    <ul class="features-list">
+                        <li>✓ Premium Quality Materials</li>
+                        <li>✓ Free Shipping Worldwide</li>
+                        <li>✓ 30-Day Money-Back Guarantee</li>
+                        <li>✓ Eco-Friendly Production</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Get in Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <p><strong>Email:</strong> info@cozyblankets.com</p>
+                    <p><strong>Phone:</strong> +1 (555) 123-4567</p>
+                    <p><strong>Address:</strong> 123 Comfort Street, Cozy City, CC 12345</p>
+                </div>
+                <form class="contact-form">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <textarea placeholder="Your Message" rows="5" required></textarea>
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h2>Shopping Cart</h2>
+            <button class="close-cart">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <p class="empty-cart">Your cart is empty</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <strong>Total: $<span id="cartTotal">0.00</span></strong>
+            </div>
+            <button class="checkout-btn">Checkout</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>CozyBlankets</h3>
+                    <p>Your trusted source for premium blankets and comfort.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#">Facebook</a>
+                        <a href="#">Instagram</a>
+                        <a href="#">Twitter</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 CozyBlankets. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
